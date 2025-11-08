@@ -33,7 +33,6 @@
     "react-hot-toast": "^2.6.0",
     "react-icons": "^5.5.0",
     "react-record-webcam": "^1.1.5",
-    "react-video-recorder": "^3.19.4",
     "react-webcam": "^7.2.0",
     "uuid": "^13.0.0",
     "zustand": "^5.0.8"
